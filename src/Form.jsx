@@ -118,7 +118,7 @@ const Form = () => {
     </div>
     <div>
         <label htmlFor="">Resume :</label>
-        <input type="file" name="" onChange={handleFileChange} id="" />
+        <input type="file" name="" onChange={handleChange} id="" />
     </div>
     <div>
         <button type='submit'>Submit</button>
